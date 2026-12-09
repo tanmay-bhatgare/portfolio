@@ -1,17 +1,5 @@
 [
   {
-    "name": "My Own Tab",
-    "description": "A Minimal & Productive Chrome New Tab Extension. Blessing Your Eyes With Perfect Dark Mode. Built For Devs By Devs",
-    "tech": [
-      "React",
-      "Tailwindcss",
-      "Chrome Extension",
-      "React Context Management"
-    ],
-    "github": "https://www.github.com/tanmay-bhatgare/my-own-tab",
-    "featured": true
-  },
-  {
     "name": "NASA Space App",
     "description": "A Weather Forecasting App, a part of NASA Space App Hackathon. It was the project of Team Orion.",
     "tech": [
@@ -23,6 +11,18 @@
       ""
     ],
     "github": "https://www.github.com/tanmay-bhatgare/nasa-spaceapp",
+    "featured": true
+  },
+  {
+    "name": "My Own Tab",
+    "description": "A Minimal & Productive Chrome New Tab Extension. Blessing Your Eyes With Perfect Dark Mode. Built For Devs By Devs",
+    "tech": [
+      "React",
+      "Tailwindcss",
+      "Chrome Extension",
+      "React Context Management"
+    ],
+    "github": "https://www.github.com/tanmay-bhatgare/my-own-tab",
     "featured": true
   },
   {
@@ -49,6 +49,18 @@
       "Tailwindcss"
     ],
     "github": "https://www.github.com/tanmay-bhatgare/pizza-app-frontend",
+    "featured": true
+  },
+  {
+    "name": "Temp. Project to test Automation",
+    "description": "A Test description",
+    "tech": [
+      "React",
+      "Tailwindcss",
+      "Chrome Extension",
+      "React Context Management"
+    ],
+    "github": "https://www.github.com/tanmay-bhatgare/tmp",
     "featured": true
   }
 ]
