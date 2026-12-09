@@ -3,8 +3,9 @@ import json
 import os
 from pathlib import Path
 from typing import Any
-from dotenv import load_dotenv
+
 import requests
+from dotenv import load_dotenv
 
 load_dotenv()
 
@@ -51,7 +52,7 @@ def list_repos(username: str | None = None):
 
         repos.extend(page)
         params["page"] += 1
-        return repos
+    return repos
 
 
 def get_file_content(owner: str, repo: str, path: str = ".portfolio", ref="main"):

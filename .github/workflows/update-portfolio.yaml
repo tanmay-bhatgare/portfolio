@@ -3,10 +3,10 @@ name: Update Portfolio JSON
 on:
   # Manual trigger
   workflow_dispatch:
-  # Trigger when script changes (but ignore JSON updates)
+  # Trigger when script changes in any branch (but ignore JSON updates)
   push:
     branches:
-      - main
+      - '**'
     paths-ignore:
       - "public/portfolio.json"
 permissions:
@@ -19,17 +19,19 @@ jobs:
     steps:
       # 1️⃣ Checkout the repo
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # 2️⃣ Set up Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
       # 3️⃣ Install uv
       - name: Install uv
         uses: astral-sh/setup-uv@v6
+        with:
+          version: "latest"
 
       # 4️⃣ Install dependencies
       - name: Install project dependencies
